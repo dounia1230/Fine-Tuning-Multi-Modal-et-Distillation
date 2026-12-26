@@ -1,0 +1,11 @@
+# Excluded from the repo
+factures/
+factures_fine_tuning_multimodal_explications.ipynb
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
